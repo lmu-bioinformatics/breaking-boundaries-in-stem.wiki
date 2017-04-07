@@ -10,3 +10,6 @@ Best practices:
     * peer instruction (clicker questions): be careful, don't change formative to summative evaluation or make all questions hard (you will destroy their confidence)
 * contextualize the assignments
     * media computation
+    * service learning
+    * robotics
+    * games
