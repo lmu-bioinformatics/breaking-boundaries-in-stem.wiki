@@ -23,3 +23,5 @@ Best practices:
         * should be talking whole time, navigator talking most, open-ended questions
         * foster culture of valuing expressions of uncertainty and confusion
         * when both partners are confused or too much uncertainty exists, recognize need for outside help
+
+Link http://peerinstruction4cs.org
