@@ -13,3 +13,13 @@ Best practices:
     * service learning
     * robotics
     * games
+* pair programming
+    * on closed lab work
+    * on homework assignments
+    * on project that's larger in scope
+    * two sit together at computer
+        * driver-keyboard
+        * navigator-advising
+        * should be talking whole time, navigator talking most, open-ended questions
+        * foster culture of valuing expressions of uncertainty and confusion
+        * when both partners are confused or too much uncertainty exists, recognize need for outside help
