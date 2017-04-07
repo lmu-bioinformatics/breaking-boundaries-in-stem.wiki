@@ -7,4 +7,4 @@ Best practices:
     * think-pair-share
     * problem based learning 
     * process oriented... (POGIL)
-    * peer instruction (clicker questions)
+    * peer instruction (clicker questions): be careful, don't change formative to summative evaluation!
